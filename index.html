@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6f5">
+  <meta name="description" content="Una sorpresa llena de cariño para una personita muy especial.">
+  <title>Para una personita muy especial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient-glow ambient-glow--one" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--two" aria-hidden="true"></div>
+  <div class="light-wash" aria-hidden="true"></div>
+  <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkle-layer" aria-hidden="true"></div>
+  <div class="heart-layer" id="heart-layer" aria-hidden="true"></div>
+
+  <span class="floating-phrase floating-phrase--left" aria-hidden="true">un cariño infinito <span>♡</span></span>
+  <span class="floating-phrase floating-phrase--right" aria-hidden="true">siempre juntas <span>✿</span></span>
+  <span class="corner-rose corner-rose--left" aria-hidden="true">❀</span>
+  <span class="corner-rose corner-rose--right" aria-hidden="true">❀</span>
+
+  <main class="page-shell">
+    <section class="letter-card" id="question-card" aria-labelledby="main-title">
+      <span class="card-corner card-corner--top" aria-hidden="true">✦　❀</span>
+      <span class="card-corner card-corner--bottom" aria-hidden="true">❀　✦</span>
+      <div class="eyebrow"><span class="eyebrow-line"></span> UNA NOTITA PARA TI <span class="eyebrow-line"></span></div>
+      <h1 id="main-title">Para una personita<br>muy especial <span class="title-heart">❤️</span></h1>
+      <p class="intro-message">Hay personas que llegan a nuestra vida y terminan convirtiéndose en un lugar al que siempre queremos volver. Tú eres una de ellas.</p>
+
+      <div class="flower-scene" id="flower-scene" role="button" tabindex="0" aria-label="Arrastra la rosa o actívala para descubrir una sorpresa" aria-keyshortcuts="Enter Space">
+        <span class="flower-orbit flower-orbit--one" aria-hidden="true">✧</span>
+        <span class="flower-orbit flower-orbit--two" aria-hidden="true">✦</span>
+        <span class="flower-orbit flower-orbit--three" aria-hidden="true">✧</span>
+        <span class="tiny-bloom tiny-bloom--left" aria-hidden="true">✿</span>
+        <span class="tiny-bloom tiny-bloom--right" aria-hidden="true">✿</span>
+        <svg class="rose-art" viewBox="0 0 280 300" role="img" aria-labelledby="rose-title">
+          <title id="rose-title">Rosa rosa con hojas delicadas</title>
+          <defs>
+            <radialGradient id="petal-light" cx="35%" cy="28%" r="75%">
+              <stop offset="0" stop-color="#ffe4e7"/>
+              <stop offset=".48" stop-color="#e996a6"/>
+              <stop offset="1" stop-color="#bd5c76"/>
+            </radialGradient>
+            <linearGradient id="petal-deep" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#f6bdc7"/>
+              <stop offset="1" stop-color="#c8627c"/>
+            </linearGradient>
+            <linearGradient id="leaf-green" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#abc39a"/>
+              <stop offset="1" stop-color="#698c70"/>
+            </linearGradient>
+            <radialGradient id="rose-glow">
+              <stop stop-color="#f6c2ca" stop-opacity=".48"/>
+              <stop offset="1" stop-color="#f6c2ca" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse class="rose-halo" cx="139" cy="127" rx="103" ry="102" fill="url(#rose-glow)"/>
+          <g class="rose-stem">
+            <path d="M140 151 C137 195 151 230 142 286" fill="none" stroke="#718e70" stroke-width="5" stroke-linecap="round"/>
+            <path d="M143 218 C114 184 90 191 87 197 C99 221 119 229 143 224Z" fill="url(#leaf-green)"/>
+            <path d="M146 245 C165 211 192 208 198 214 C191 238 172 252 145 252Z" fill="url(#leaf-green)"/>
+            <path d="M93 198 Q117 206 138 221 M193 216 Q169 231 148 246" fill="none" stroke="#d3dec1" stroke-width="1.5" opacity=".8"/>
+          </g>
+          <g class="rose-bloom">
+            <g class="rose-petal rose-petal--outer-a">
+              <path d="M139 135 C105 126 78 102 90 75 C100 52 127 63 139 87 C151 59 179 56 190 79 C203 106 174 129 139 135Z" fill="url(#petal-deep)"/>
+            </g>
+            <g class="rose-petal rose-petal--outer-b">
+              <path d="M139 135 C107 154 72 153 68 126 C64 101 89 87 113 99 C111 69 132 51 152 67 C174 85 162 118 139 135Z" fill="url(#petal-light)"/>
+            </g>
+            <g class="rose-petal rose-petal--outer-c">
+              <path d="M139 135 C147 102 172 79 194 95 C215 110 205 138 181 149 C206 164 207 190 185 199 C159 209 139 178 139 135Z" fill="url(#petal-deep)"/>
+            </g>
+            <g class="rose-petal rose-petal--outer-d">
+              <path d="M139 135 C169 145 187 170 171 190 C157 209 132 198 124 174 C109 198 83 198 74 176 C64 151 98 133 139 135Z" fill="url(#petal-light)"/>
+            </g>
+            <g class="rose-petal rose-petal--inner-a">
+              <path d="M139 139 C110 130 102 109 116 96 C127 85 140 97 142 111 C153 91 172 94 177 109 C183 126 161 141 139 139Z" fill="#e88e9f"/>
+            </g>
+            <g class="rose-petal rose-petal--inner-b">
+              <path d="M139 140 C151 117 172 116 180 131 C187 146 168 159 151 154 C166 169 157 185 143 183 C128 181 125 158 139 140Z" fill="#d8798e"/>
+            </g>
+            <path d="M140 143 C124 140 120 127 130 119 C137 113 146 120 144 129 C155 119 165 126 160 136 C156 144 146 147 140 143Z" fill="#f3b4bd"/>
+            <path d="M140 140 C137 132 140 126 145 125" fill="none" stroke="#ffe0e2" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g class="rose-glints" fill="#fff7ed">
+            <circle cx="92" cy="86" r="2.5"/><circle cx="188" cy="103" r="2"/>
+            <circle cx="173" cy="178" r="2.4"/><circle cx="106" cy="161" r="1.8"/>
+          </g>
+        </svg>
+        <span class="flower-caption">una flor para ti</span>
+      </div>
+
+      <div class="flower-surprise-row">
+        <button class="heart-reveal-button" id="open-flower-surprise" type="button" aria-label="CLICK para abrir la sorpresa" aria-haspopup="dialog" hidden>
+          <svg viewBox="0 0 64 60" aria-hidden="true">
+            <defs>
+              <linearGradient id="heart-button-fill" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#f18ba0"/>
+                <stop offset="1" stop-color="#c84f70"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#heart-button-fill)" d="M32 57 5.8 30.3C-6.7 12.6 12 0 24 6c3.4 1.7 6.1 4.7 8 8 1.9-3.3 4.6-6.3 8-8 12-6 30.7 6.6 18.2 24.3L32 57Z"/>
+          </svg>
+          <span>CLICK</span>
+        </button>
+      </div>
+
+      <div class="divider" aria-hidden="true"><span>✦</span></div>
+      <p class="question">¿Quieres seguir siendo la persona más importante para mí?</p>
+      <p class="response-hint" id="response-hint" aria-live="polite"></p>
+      <p class="after-no-hint" id="after-no-hint" hidden>Creo que ya sabes cuál es la respuesta correcta. JAJAJA ❤️</p>
+      <div class="button-row" id="button-row">
+        <button class="button button--yes" id="yes-button" type="button">
+          <span aria-hidden="true">❤</span> ¡SÍ, POR SUPUESTO!
+        </button>
+        <button class="button button--no" id="no-button" type="button">No...</button>
+      </div>
+      <div class="card-signoff-row">
+        <p class="card-signoff">con todo mi cariño <span aria-hidden="true">♡</span></p>
+      </div>
+    </section>
+
+    <section class="celebration" id="celebration" aria-labelledby="celebration-title" hidden>
+      <span class="celebration-spark celebration-spark--one" aria-hidden="true">✧</span>
+      <span class="celebration-spark celebration-spark--two" aria-hidden="true">✦</span>
+      <span class="celebration-kicker">UN RECUERDO QUE QUIERO GUARDAR SIEMPRE</span>
+      <h2 id="celebration-title">Es lo más hermoso que he visto, quiero seguir contigo hasta el fin de los tiempos</h2>
+      <p class="celebration-yes">¡SABÍA QUE DIRÍAS QUE SÍ! <span>❤️</span></p>
+      <div class="divider divider--light" aria-hidden="true"><span>✦</span></div>
+      <p class="celebration-message">Gracias por seguir formando parte de mi vida. No tienes idea de lo mucho que significas para mí. Gracias por cada risa, cada conversación, cada momento y por ser esa personita que hace mis días mucho más especiales. No importa cuánto tiempo pase ni cuántas cosas cambien, siempre voy a querer conservar esta amistad tan bonita. Te quiero muchísimo, mi niña. ❤️</p>
+      <div class="music-control" id="music-control" hidden>
+        <audio id="background-music" src="musica/Girls' Generation 소녀시대 'Gee' MV.mp3" preload="none" loop></audio>
+        <button class="music-button" id="music-button" type="button" aria-label="Pausar música">
+          <span class="music-icon" id="music-icon" aria-hidden="true">Ⅱ</span>
+          <span id="music-label">Pausar canción</span>
+        </button>
+        <span class="music-note" aria-hidden="true">♪</span>
+      </div>
+      <p class="final-note">siempre, tu mejor amigo:333 <span aria-hidden="true">♡</span></p>
+    </section>
+  </main>
+
+  <button class="envelope-trigger" id="open-letter" type="button" aria-label="Abrir una cartita para ti" aria-haspopup="dialog">
+    <span class="envelope-spark envelope-spark--one" aria-hidden="true">✦</span>
+    <span class="envelope-spark envelope-spark--two" aria-hidden="true">✧</span>
+    <span class="envelope">
+      <span class="envelope-paper" aria-hidden="true"></span>
+      <span class="envelope-flap" aria-hidden="true"></span>
+      <span class="envelope-heart" aria-hidden="true">♥</span>
+    </span>
+    <span class="envelope-caption">abre tu cartita</span>
+  </button>
+
+  <button class="memories-trigger" id="open-memories" type="button" aria-label="Abrir nuestros recuerdos" aria-haspopup="dialog" aria-controls="memories-modal">
+    <img class="memories-logo" src="imagenes/logo-recuerdos.png" alt="">
+    <span class="memories-button-copy">
+      <span class="memories-button-title">Nuestros recuerdos</span>
+      <span class="memories-button-description">Haz clic en una foto para verla más cerquita</span>
+    </span>
+  </button>
+
+  <div class="modal-backdrop" id="letter-modal" hidden>
+    <section class="letter-modal modal-panel" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+      <button class="modal-close" id="close-letter" type="button" aria-label="Cerrar carta">×</button>
+      <div class="letter-modal-scroll">
+        <div class="letter-stamp" aria-hidden="true">♡</div>
+        <span class="modal-eyebrow">ESCRITA CON MUCHO CARIÑO</span>
+        <h2 id="letter-title">Una cartita para ti <span>💌</span></h2>
+        <div class="letter-copy">
+          <p>No sé si alguna vez te he dicho lo importante que eres para mí. A veces las palabras no son suficientes para explicar lo mucho que significa tenerte en mi vida. Quiero que sepas que eres una persona increíble y que cada recuerdo contigo tiene un lugar especial en mi corazón.</p>
+          <p>Espero que nunca olvides lo especial que eres, que siempre tengas motivos para sonreír y que, sin importar las circunstancias, nunca dudes del cariño que te tengo.</p>
+          <p>Gracias por ser tú, por tu amistad y por todos esos momentos que hacen que nuestra historia sea tan bonita💓</p>
+        </div>
+        <blockquote class="love-quote">
+          <p class="love-quote-title">El amor más fuerte es aquel que puede mostrar su fragilidad</p>
+          <p class="love-quote-meaning"><strong>Significa:</strong> el amor no consiste en aparentar ser fuerte todo el tiempo, sino en tener la confianza de mostrar tus miedos, inseguridades y debilidades sin temor a ser juzgado. Porque amar profundamente también es permitirse ser vulnerable💓</p>
+          <p class="love-quote-signoff">TE AMUUU💓</p>
+        </blockquote>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop memories-backdrop" id="memories-modal" hidden>
+    <section class="memories-modal modal-panel" role="dialog" aria-modal="true" aria-labelledby="memories-title">
+      <button class="modal-close" id="close-memories" type="button" aria-label="Cerrar nuestros recuerdos">×</button>
+      <div class="memories-scroll">
+        <div class="gallery-heading">
+          <span class="gallery-sparkle" aria-hidden="true">✧</span>
+          <h2 id="memories-title">Nuestros recuerdos</h2>
+          <p>Haz clic en una foto para verla más cerquita</p>
+        </div>
+        <div class="photo-gallery" id="photo-gallery" aria-label="Galería de nuestros recuerdos"></div>
+        <p class="gallery-empty" id="gallery-empty" hidden>Aún no hay fotos para mostrar.</p>
+        <div class="featured-memory">
+          <button class="featured-memory-button" id="featured-memory-button" type="button" aria-expanded="false" aria-controls="featured-memory-message">
+            <img src="imagenes/images%20(1).jpg" alt="Una foto especial de nuestros recuerdos">
+            <span class="featured-memory-prompt">Toca la foto para descubrir un mensajito 💓</span>
+          </button>
+          <p class="featured-memory-message" id="featured-memory-message" hidden>Puedo correr a la velocidad del sonido, pero no existe velocidad suficiente para alejarme de alguien que hace latir mi corazón💓💙</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop flower-surprise-backdrop" id="flower-surprise-modal" hidden>
+    <section class="flower-surprise-modal modal-panel" role="dialog" aria-modal="true" aria-labelledby="flower-surprise-title">
+      <button class="modal-close" id="close-flower-surprise" type="button" aria-label="Cerrar sorpresa">×</button>
+      <div class="flower-surprise-content">
+        <span class="flower-surprise-stamp" aria-hidden="true">♡</span>
+        <span class="modal-eyebrow">UNA SORPRESA PARA TI</span>
+        <h2 id="flower-surprise-title">Un videito y una foto 💗</h2>
+        <div class="flower-surprise-media">
+          <div class="flower-video-column">
+            <div class="flower-video-frame">
+              <iframe id="flower-surprise-video" title="Video sorpresa" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen hidden></iframe>
+              <p class="flower-video-placeholder" id="flower-video-placeholder">Aquí aparecerá tu video. Pega su enlace en <code>surpriseVideoUrl</code> en <code>script.js</code>.</p>
+            </div>
+            <a class="flower-video-link" id="flower-video-link" target="_blank" rel="noopener noreferrer" hidden>Ver video en otra pestaña ↗</a>
+          </div>
+          <figure class="flower-surprise-photo">
+            <img src="imagenes/images.jpg" alt="Una foto nueva para acompañar el video" loading="lazy">
+            <figcaption>un recuerdo más para guardar 💓</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="lightbox-backdrop" id="lightbox" hidden>
+    <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+      <button class="modal-close lightbox-close" id="close-lightbox" type="button" aria-label="Cerrar fotografía">×</button>
+      <button class="lightbox-arrow lightbox-arrow--prev" id="previous-photo" type="button" aria-label="Fotografía anterior">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-arrow--next" id="next-photo" type="button" aria-label="Fotografía siguiente">›</button>
+    </div>
+  </div>
+
+  <audio id="no-sound" src="sonidos/no.mp3" preload="none" aria-hidden="true"></audio>
+  <div class="screen-reader-only" id="announcement" aria-live="assertive"></div>
+</body>
+</html>
